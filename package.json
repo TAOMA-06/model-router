@@ -1,0 +1,31 @@
+{
+  "name": "pi-model-router",
+  "version": "0.1.0",
+  "description": "Skill-aware model routing, adaptive reasoning and opt-in review for the Pi coding agent.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TAOMA-06/model-router.git"
+  },
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "model-routing"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "exports": {
+    ".": "./index.ts"
+  },
+  "engines": {
+    "node": ">=22.22.0"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-ai": "*"
+  }
+}
