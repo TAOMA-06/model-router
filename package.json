@@ -1,7 +1,7 @@
 {
   "name": "pi-model-router",
-  "version": "0.1.0",
-  "description": "Skill-aware model routing, adaptive reasoning and opt-in review for the Pi coding agent.",
+  "version": "0.2.0",
+  "description": "Jev-driven model selection and adaptive reasoning for Pi using four ChatGPT subscription models.",
   "license": "MIT",
   "type": "module",
   "repository": {
@@ -25,7 +25,10 @@
     "node": ">=22.22.0"
   },
   "peerDependencies": {
-    "@earendil-works/pi-coding-agent": "*",
-    "@earendil-works/pi-ai": "*"
+    "@earendil-works/pi-coding-agent": "1.10.x",
+    "@earendil-works/pi-ai": "1.10.x"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test router.test.mjs"
   }
 }
